@@ -1,0 +1,5 @@
+Video,Label,Scene Changes/min Score,Motion Intensity Score,Loudness Std Score,Silence Ratio Score,Energy Tempo (peaks/min) Score,Composite Score
+Video A (High),High,0.0,0.0,25.8,62.6,48.8,24.3
+Video B (High),High,100.0,100.0,100.0,74.8,100.0,96.2
+Video C (Low),Low,25.5,33.1,0.0,100.0,90.3,46.1
+Video D (Low),Low,92.2,48.5,49.0,0.0,0.0,42.5

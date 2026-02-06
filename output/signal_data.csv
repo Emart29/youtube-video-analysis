@@ -1,0 +1,5 @@
+Video,Label,Views,Likes,Comments,Duration (s),Scene Changes/min,Motion Intensity,Loudness Std,Silence Ratio,Energy Tempo (peaks/min)
+Video A (High),High,89000,1800,112,511.0,0.94,0.4,0.03651,0.051,292.8
+Video B (High),High,74000,1800,189,893.2,6.31,8.67,0.0687,0.038,329.8
+Video C (Low),Low,3500,97,23,728.8,2.31,3.14,0.02532,0.011,322.8
+Video D (Low),Low,1000,20,6,773.7,5.89,4.41,0.04659,0.118,257.5

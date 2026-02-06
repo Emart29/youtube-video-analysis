@@ -1,0 +1,7 @@
+yt-dlp
+opencv-python
+librosa
+matplotlib
+pandas==2.3.5
+numpy==2.3.5
+scikit-learn==1.8.0
